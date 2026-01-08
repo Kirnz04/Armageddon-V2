@@ -1,0 +1,18 @@
+[1/5] cd /Users/sousou04/Documents/GhostESP/Ghost_ESP/build/esp-idf/esptool_py && /Users/sousou04/.espressif/python_env/idf5.4_py3.14_env/bin/python /Users/sousou04/esp/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app /Users/sousou04/Documents/GhostESP/Ghost_ESP/build/partition_table/partition-table.bin /Users/sousou04/Documents/GhostESP/Ghost_ESP/build/Ghost_ESP_IDF.bin
+Ghost_ESP_IDF.bin binary size 0x36db90 bytes. Smallest app partition is 0x3d0000 bytes. 0x62470 bytes (10%) free.
+[2/5] Performing build step for 'bootloader'
+[1/1] cd /Users/sousou04/Documents/GhostESP/Ghost_ESP/build/bootloader/esp-idf/esptool_py && /Users/sousou04/.espressif/python_env/idf5.4_py3.14_env/bin/python /Users/sousou04/esp/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x0 /Users/sousou04/Documents/GhostESP/Ghost_ESP/build/bootloader/bootloader.bin
+Bootloader binary size 0x4e10 bytes. 0x31f0 bytes (39%) free.
+[3/5] No install step for 'bootloader'
+[4/5] Completed 'bootloader'
+[4/5] cd /Users/sousou04/esp/esp-idf/components/esptool_py && /usr/local/bin/cmake -D IDF_PATH=/Users/sousou04/esp/esp-idf -D "SERIAL_TOOL=/Users/sousou04/.espressif/python_env/idf5.4_py3.14_env/bin/python;;/Users/sousou04/esp/esp-idf/components/esptool_py/esptool/esptool.py;--chip;esp32s3" -D "SERIAL_TOOL_ARGS=--before=default_reset;--after=hard_reset;write_flash;@flash_args" -D WORKING_DIRECTORY=/Users/sousou04/Documents/GhostESP/Ghost_ESP/build -P /Users/sousou04/esp/esp-idf/components/esptool_py/run_serial_tool.cmake
+esptool.py --chip esp32s3 -p /dev/cu.usbserial-1410 -b 460800 --before=default_reset --after=hard_reset write_flash --flash_mode dio --flash_freq 80m --flash_size 4MB 0x0 bootloader/bootloader.bin 0x10000 Ghost_ESP_IDF.bin 0x8000 partition_table/partition-table.bin
+esptool.py v4.10.0
+Serial port /dev/cu.usbserial-1410
+
+A fatal error occurred: Could not open /dev/cu.usbserial-1410, the port is busy or doesn't exist.
+([Errno 35] Could not exclusively lock port /dev/cu.usbserial-1410: [Errno 35] Resource temporarily unavailable)
+
+FAILED: [code=1] CMakeFiles/flash /Users/sousou04/Documents/GhostESP/Ghost_ESP/build/CMakeFiles/flash 
+cd /Users/sousou04/esp/esp-idf/components/esptool_py && /usr/local/bin/cmake -D IDF_PATH=/Users/sousou04/esp/esp-idf -D "SERIAL_TOOL=/Users/sousou04/.espressif/python_env/idf5.4_py3.14_env/bin/python;;/Users/sousou04/esp/esp-idf/components/esptool_py/esptool/esptool.py;--chip;esp32s3" -D "SERIAL_TOOL_ARGS=--before=default_reset;--after=hard_reset;write_flash;@flash_args" -D WORKING_DIRECTORY=/Users/sousou04/Documents/GhostESP/Ghost_ESP/build -P /Users/sousou04/esp/esp-idf/components/esptool_py/run_serial_tool.cmake
+ninja: build stopped: subcommand failed.

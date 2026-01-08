@@ -1,0 +1,81 @@
+CMake Warning at /Users/sousou04/esp/esp-idf/tools/cmake/git_submodules.cmake:52 (message):
+  Git submodule components/openthread/openthread is out of date.  Run the
+  following command to fix: git submodule update --init --recursive
+Call Stack (most recent call first):
+  /Users/sousou04/esp/esp-idf/tools/cmake/build.cmake:109 (git_submodule_check)
+  /Users/sousou04/esp/esp-idf/tools/cmake/build.cmake:272 (__build_get_idf_git_revision)
+  /Users/sousou04/esp/esp-idf/tools/cmake/idf.cmake:53 (__build_init)
+  /Users/sousou04/esp/esp-idf/tools/cmake/project.cmake:29 (include)
+  CMakeLists.txt:24 (include)
+
+
+info: INFO: Symbol LV_I2C defined in multiple locations (see below). Please check if this is a correct behavior or a random name match:
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_tft/Kconfig:1009
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:515
+info: INFO: Symbol LV_TOUCH_SPI_MISO defined in multiple locations (see below). Please check if this is a correct behavior or a random name match:
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:222
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:87
+info: INFO: Symbol LV_TOUCH_SPI_MOSI defined in multiple locations (see below). Please check if this is a correct behavior or a random name match:
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:233
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:96
+info: INFO: Symbol LV_TOUCH_SPI_CLK defined in multiple locations (see below). Please check if this is a correct behavior or a random name match:
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:105
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:245
+info: INFO: Symbol LV_TOUCH_SPI_CS defined in multiple locations (see below). Please check if this is a correct behavior or a random name match:
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:254
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:113
+info: INFO: Symbol LV_TOUCH_X_MIN defined in multiple locations (see below). Please check if this is a correct behavior or a random name match:
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:266
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:345
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:385
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:133
+info: INFO: Symbol LV_TOUCH_Y_MIN defined in multiple locations (see below). Please check if this is a correct behavior or a random name match:
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:139
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:391
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:271
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:350
+info: INFO: Symbol LV_TOUCH_X_MAX defined in multiple locations (see below). Please check if this is a correct behavior or a random name match:
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:276
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:397
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:355
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:145
+info: INFO: Symbol LV_TOUCH_Y_MAX defined in multiple locations (see below). Please check if this is a correct behavior or a random name match:
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:281
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:360
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:403
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:151
+info: INFO: Symbol LV_TOUCH_XY_SWAP defined in multiple locations (see below). Please check if this is a correct behavior or a random name match:
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:157
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:365
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:286
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:409
+info: INFO: Symbol LV_TOUCH_INVERT_X defined in multiple locations (see below). Please check if this is a correct behavior or a random name match:
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:414
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:162
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:291
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:370
+info: INFO: Symbol LV_TOUCH_INVERT_Y defined in multiple locations (see below). Please check if this is a correct behavior or a random name match:
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:375
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:419
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:167
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:296
+warning: the value '0x40' is invalid for SOC_CPU_WATCHPOINT_MAX_REGION_SIZE (defined at /Users/sousou04/esp/esp-idf/./components/soc/esp32s3/include/soc/Kconfig.soc_caps.in:410), which has type int -- assignment ignored
+/var/folders/cd/rnkfvxms36sbf1ppv4ffpw380000gn/T/kconfgen_tmp5to043dr:216: warning: '1' is not a valid value for the bool symbol SOC_SDM_GROUPS (defined at /Users/sousou04/esp/esp-idf/./components/soc/esp32s3/include/soc/Kconfig.soc_caps.in:830). Assignment ignored.
+info: Trying to set symbol ESPTOOLPY_FLASHSIZE_2MB to n, but it is currently selected by choice ESPTOOLPY_FLASHSIZE. For setting it to n, set another choice symbol to y instead.
+info: Trying to set symbol PARTITION_TABLE_SINGLE_APP to n, but it is currently selected by choice PARTITION_TABLE_TYPE. For setting it to n, set another choice symbol to y instead.
+info: Trying to set symbol COMPILER_OPTIMIZATION_DEBUG to n, but it is currently selected by choice COMPILER_OPTIMIZATION. For setting it to n, set another choice symbol to y instead.
+info: Trying to set symbol COMPILER_ORPHAN_SECTIONS_WARNING to n, but it is currently selected by choice COMPILER_ORPHAN_SECTIONS. For setting it to n, set another choice symbol to y instead.
+info: Trying to set symbol BT_BLUEDROID_ENABLED to n, but it is currently selected by choice BT_HOST. For setting it to n, set another choice symbol to y instead.
+info: Trying to set symbol ESP_DEFAULT_CPU_FREQ_MHZ_160 to n, but it is currently selected by choice ESP_DEFAULT_CPU_FREQ_MHZ. For setting it to n, set another choice symbol to y instead.
+info: Trying to set symbol ESP32S3_DATA_CACHE_LINE_32B to n, but it is currently selected by choice ESP32S3_DATA_CACHE_LINE_SIZE. For setting it to n, set another choice symbol to y instead.
+info: Trying to set symbol FATFS_LFN_NONE to n, but it is currently selected by choice FATFS_LONG_FILENAMES. For setting it to n, set another choice symbol to y instead.
+info: Trying to set symbol LV_TOUCH_CONTROLLER_NONE to n, but it is currently selected by choice None. For setting it to n, set another choice symbol to y instead.
+CMake Deprecation Warning at /Users/sousou04/esp/esp-idf/components/mbedtls/mbedtls/CMakeLists.txt:21 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+
+

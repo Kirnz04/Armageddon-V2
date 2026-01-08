@@ -1,0 +1,133 @@
+[1/10] Performing build step for 'bootloader'
+[1/1] cd /Users/sousou04/Documents/GhostESP/Ghost_ESP/build/bootloader/esp-idf/esptool_py && /Users/sousou04/.espressif/python_env/idf5.4_py3.14_env/bin/python /Users/sousou04/esp/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x0 /Users/sousou04/Documents/GhostESP/Ghost_ESP/build/bootloader/bootloader.bin
+Bootloader binary size 0x4e10 bytes. 0x31f0 bytes (39%) free.
+[2/10] No install step for 'bootloader'
+[3/10] Completed 'bootloader'
+[4/10] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/managers/ap_manager.c.obj
+/Users/sousou04/Documents/GhostESP/Ghost_ESP/main/managers/ap_manager.c:265:13: warning: 'settings_ap_enabled_key_exists' defined but not used [-Wunused-function]
+  265 | static bool settings_ap_enabled_key_exists(void) {
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /Users/sousou04/Documents/GhostESP/Ghost_ESP/include/core/serial_manager.h:8,
+                 from /Users/sousou04/Documents/GhostESP/Ghost_ESP/main/managers/ap_manager.c:12:
+/Users/sousou04/Documents/GhostESP/Ghost_ESP/include/managers/display_manager.h:13:17: warning: 'rainbow_hue' defined but not used [-Wunused-variable]
+   13 | static uint16_t rainbow_hue = 0;
+      |                 ^~~~~~~~~~~
+/Users/sousou04/Documents/GhostESP/Ghost_ESP/include/managers/display_manager.h:12:20: warning: 'rainbow_timer' defined but not used [-Wunused-variable]
+   12 | static lv_timer_t *rainbow_timer = NULL;
+      |                    ^~~~~~~~~~~~~
+[5/10] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/core/commandline.c.obj
+In file included from /Users/sousou04/Documents/GhostESP/Ghost_ESP/main/core/commandline.c:79:
+/Users/sousou04/esp/esp-idf/components/heap/include/esp_heap_trace.h:18:2: warning: #warning "esp_heap_trace.h is included but heap tracing is disabled in menuconfig, functions are no-ops" [-Wcpp]
+   18 | #warning "esp_heap_trace.h is included but heap tracing is disabled in menuconfig, functions are no-ops"
+      |  ^~~~~~~
+/Users/sousou04/Documents/GhostESP/Ghost_ESP/main/core/commandline.c: In function 'handle_wifi_connection':
+/Users/sousou04/Documents/GhostESP/Ghost_ESP/main/core/commandline.c:994:5: warning: 'sntp_setoperatingmode' is deprecated: use esp_sntp_setoperatingmode() instead [-Wdeprecated-declarations]
+  994 |     sntp_setoperatingmode(SNTP_OPMODE_POLL);
+      |     ^~~~~~~~~~~~~~~~~~~~~
+In file included from /Users/sousou04/Documents/GhostESP/Ghost_ESP/main/core/commandline.c:7:
+/Users/sousou04/esp/esp-idf/components/lwip/include/apps/esp_sntp.h:249:6: note: declared here
+  249 | void sntp_setoperatingmode(u8_t operating_mode)
+      |      ^~~~~~~~~~~~~~~~~~~~~
+/Users/sousou04/Documents/GhostESP/Ghost_ESP/main/core/commandline.c:995:5: warning: 'sntp_setservername' is deprecated: use esp_sntp_setservername() instead [-Wdeprecated-declarations]
+  995 |     sntp_setservername(0, "pool.ntp.org");
+      |     ^~~~~~~~~~~~~~~~~~
+/Users/sousou04/esp/esp-idf/components/lwip/include/apps/esp_sntp.h:263:6: note: declared here
+  263 | void sntp_setservername(u8_t idx, const char *server)
+      |      ^~~~~~~~~~~~~~~~~~
+/Users/sousou04/Documents/GhostESP/Ghost_ESP/main/core/commandline.c:996:5: warning: 'sntp_init' is deprecated: use esp_sntp_init() instead [-Wdeprecated-declarations]
+  996 |     sntp_init();
+      |     ^~~~~~~~~
+/Users/sousou04/esp/esp-idf/components/lwip/include/apps/esp_sntp.h:269:6: note: declared here
+  269 | void sntp_init(void)
+      |      ^~~~~~~~~
+/Users/sousou04/Documents/GhostESP/Ghost_ESP/main/core/commandline.c: In function 'handle_scan_ssh':
+/Users/sousou04/Documents/GhostESP/Ghost_ESP/main/core/commandline.c:3585:10: warning: unused variable 'msg_buf' [-Wunused-variable]
+ 3585 |     char msg_buf[64];
+      |          ^~~~~~~
+/Users/sousou04/Documents/GhostESP/Ghost_ESP/main/core/commandline.c: In function 'handle_chip_info_cmd':
+/Users/sousou04/Documents/GhostESP/Ghost_ESP/main/core/commandline.c:6273:14: warning: unused variable 'flash_size' [-Wunused-variable]
+ 6273 |     uint32_t flash_size;
+      |              ^~~~~~~~~~
+In file included from /Users/sousou04/Documents/GhostESP/Ghost_ESP/include/core/serial_manager.h:8,
+                 from /Users/sousou04/Documents/GhostESP/Ghost_ESP/main/core/commandline.c:5:
+/Users/sousou04/Documents/GhostESP/Ghost_ESP/include/managers/display_manager.h: At top level:
+/Users/sousou04/Documents/GhostESP/Ghost_ESP/include/managers/display_manager.h:13:17: warning: 'rainbow_hue' defined but not used [-Wunused-variable]
+   13 | static uint16_t rainbow_hue = 0;
+      |                 ^~~~~~~~~~~
+/Users/sousou04/Documents/GhostESP/Ghost_ESP/include/managers/display_manager.h:12:20: warning: 'rainbow_timer' defined but not used [-Wunused-variable]
+   12 | static lv_timer_t *rainbow_timer = NULL;
+      |                    ^~~~~~~~~~~~~
+In file included from /Users/sousou04/Documents/GhostESP/Ghost_ESP/main/core/commandline.c:4:
+/Users/sousou04/Documents/GhostESP/Ghost_ESP/include/core/callbacks.h:90:16: warning: 'router_ip' defined but not used [-Wunused-variable]
+   90 | static uint8_t router_ip[4];
+      |                ^~~~~~~~~
+[6/10] Linking C static library esp-idf/main/libmain.a
+[7/10] Generating ld/sections.ld
+info: INFO: Symbol LV_I2C defined in multiple locations (see below). Please check if this is a correct behavior or a random name match:
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:515
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_tft/Kconfig:1009
+info: INFO: Symbol LV_TOUCH_SPI_MISO defined in multiple locations (see below). Please check if this is a correct behavior or a random name match:
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:87
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:222
+info: INFO: Symbol LV_TOUCH_SPI_MOSI defined in multiple locations (see below). Please check if this is a correct behavior or a random name match:
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:96
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:233
+info: INFO: Symbol LV_TOUCH_SPI_CLK defined in multiple locations (see below). Please check if this is a correct behavior or a random name match:
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:105
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:245
+info: INFO: Symbol LV_TOUCH_SPI_CS defined in multiple locations (see below). Please check if this is a correct behavior or a random name match:
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:113
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:254
+info: INFO: Symbol LV_TOUCH_X_MIN defined in multiple locations (see below). Please check if this is a correct behavior or a random name match:
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:345
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:133
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:385
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:266
+info: INFO: Symbol LV_TOUCH_Y_MIN defined in multiple locations (see below). Please check if this is a correct behavior or a random name match:
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:350
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:271
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:391
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:139
+info: INFO: Symbol LV_TOUCH_X_MAX defined in multiple locations (see below). Please check if this is a correct behavior or a random name match:
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:276
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:397
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:355
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:145
+info: INFO: Symbol LV_TOUCH_Y_MAX defined in multiple locations (see below). Please check if this is a correct behavior or a random name match:
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:281
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:403
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:151
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:360
+info: INFO: Symbol LV_TOUCH_XY_SWAP defined in multiple locations (see below). Please check if this is a correct behavior or a random name match:
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:365
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:157
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:409
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:286
+info: INFO: Symbol LV_TOUCH_INVERT_X defined in multiple locations (see below). Please check if this is a correct behavior or a random name match:
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:291
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:162
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:414
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:370
+info: INFO: Symbol LV_TOUCH_INVERT_Y defined in multiple locations (see below). Please check if this is a correct behavior or a random name match:
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:296
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:167
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:419
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:375
+info: Trying to set symbol ESPTOOLPY_FLASHSIZE_2MB to n, but it is currently selected by choice ESPTOOLPY_FLASHSIZE. For setting it to n, set another choice symbol to y instead.
+info: Trying to set symbol PARTITION_TABLE_SINGLE_APP to n, but it is currently selected by choice PARTITION_TABLE_TYPE. For setting it to n, set another choice symbol to y instead.
+info: Trying to set symbol COMPILER_OPTIMIZATION_DEBUG to n, but it is currently selected by choice COMPILER_OPTIMIZATION. For setting it to n, set another choice symbol to y instead.
+info: Trying to set symbol COMPILER_ORPHAN_SECTIONS_WARNING to n, but it is currently selected by choice COMPILER_ORPHAN_SECTIONS. For setting it to n, set another choice symbol to y instead.
+info: Trying to set symbol BT_BLUEDROID_ENABLED to n, but it is currently selected by choice BT_HOST. For setting it to n, set another choice symbol to y instead.
+info: Trying to set symbol ESP_DEFAULT_CPU_FREQ_MHZ_160 to n, but it is currently selected by choice ESP_DEFAULT_CPU_FREQ_MHZ. For setting it to n, set another choice symbol to y instead.
+info: Trying to set symbol ESP32S3_DATA_CACHE_LINE_32B to n, but it is currently selected by choice ESP32S3_DATA_CACHE_LINE_SIZE. For setting it to n, set another choice symbol to y instead.
+info: Trying to set symbol FATFS_LFN_NONE to n, but it is currently selected by choice FATFS_LONG_FILENAMES. For setting it to n, set another choice symbol to y instead.
+info: Trying to set symbol LV_TOUCH_CONTROLLER_NONE to n, but it is currently selected by choice None. For setting it to n, set another choice symbol to y instead.
+[8/10] Linking CXX executable Ghost_ESP_IDF.elf
+[9/10] Generating binary image from built executable
+esptool.py v4.10.0
+Creating esp32s3 image...
+Merged 2 ELF sections
+Successfully created esp32s3 image.
+Generated /Users/sousou04/Documents/GhostESP/Ghost_ESP/build/Ghost_ESP_IDF.bin
+[10/10] cd /Users/sousou04/Documents/GhostESP/Ghost_ESP/build/esp-idf/esptool_py && /Users/sousou04/.espressif/python_env/idf5.4_py3.14_env/bin/python /Users/sousou04/esp/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app /Users/sousou04/Documents/GhostESP/Ghost_ESP/build/partition_table/partition-table.bin /Users/sousou04/Documents/GhostESP/Ghost_ESP/build/Ghost_ESP_IDF.bin
+Ghost_ESP_IDF.bin binary size 0x36de50 bytes. Smallest app partition is 0x3d0000 bytes. 0x621b0 bytes (10%) free.

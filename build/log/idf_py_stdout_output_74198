@@ -1,0 +1,161 @@
+[1/10] Performing build step for 'bootloader'
+[1/1] cd /Users/sousou04/Documents/GhostESP/Ghost_ESP/build/bootloader/esp-idf/esptool_py && /Users/sousou04/.espressif/python_env/idf5.4_py3.14_env/bin/python /Users/sousou04/esp/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x0 /Users/sousou04/Documents/GhostESP/Ghost_ESP/build/bootloader/bootloader.bin
+Bootloader binary size 0x4e10 bytes. 0x31f0 bytes (39%) free.
+[2/10] No install step for 'bootloader'
+[3/10] Completed 'bootloader'
+[4/10] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/managers/ap_manager.c.obj
+/Users/sousou04/Documents/GhostESP/Ghost_ESP/main/managers/ap_manager.c:262:13: warning: 'settings_ap_enabled_key_exists' defined but not used [-Wunused-function]
+  262 | static bool settings_ap_enabled_key_exists(void) {
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /Users/sousou04/Documents/GhostESP/Ghost_ESP/include/core/serial_manager.h:8,
+                 from /Users/sousou04/Documents/GhostESP/Ghost_ESP/main/managers/ap_manager.c:11:
+/Users/sousou04/Documents/GhostESP/Ghost_ESP/include/managers/display_manager.h:13:17: warning: 'rainbow_hue' defined but not used [-Wunused-variable]
+   13 | static uint16_t rainbow_hue = 0;
+      |                 ^~~~~~~~~~~
+/Users/sousou04/Documents/GhostESP/Ghost_ESP/include/managers/display_manager.h:12:20: warning: 'rainbow_timer' defined but not used [-Wunused-variable]
+   12 | static lv_timer_t *rainbow_timer = NULL;
+      |                    ^~~~~~~~~~~~~
+[5/10] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/managers/wifi_manager.c.obj
+/Users/sousou04/Documents/GhostESP/Ghost_ESP/main/managers/wifi_manager.c: In function 'captive_portal_redirect_handler':
+/Users/sousou04/Documents/GhostESP/Ghost_ESP/main/managers/wifi_manager.c:997:22: warning: initialization discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  997 |     char *req_host = get_host_from_req(req);
+      |                      ^~~~~~~~~~~~~~~~~
+/Users/sousou04/Documents/GhostESP/Ghost_ESP/main/managers/wifi_manager.c: In function 'animate_led_based_on_amplitude':
+/Users/sousou04/Documents/GhostESP/Ghost_ESP/main/managers/wifi_manager.c:2496:20: warning: unused variable 'error_rate_limit_ms' [-Wunused-variable]
+ 2496 |     const uint32_t error_rate_limit_ms = 5000;
+      |                    ^~~~~~~~~~~~~~~~~~~
+/Users/sousou04/Documents/GhostESP/Ghost_ESP/main/managers/wifi_manager.c:2495:14: warning: unused variable 'last_error_time' [-Wunused-variable]
+ 2495 |     uint32_t last_error_time = 0;
+      |              ^~~~~~~~~~~~~~~
+/Users/sousou04/Documents/GhostESP/Ghost_ESP/main/managers/wifi_manager.c: In function 'wifi_manager_print_scan_results_with_oui':
+/Users/sousou04/Documents/GhostESP/Ghost_ESP/main/managers/wifi_manager.c:3877:13: warning: unused variable 'log_len' [-Wunused-variable]
+ 3877 |         int log_len = snprintf(log_entry, sizeof(log_entry),
+      |             ^~~~~~~
+/Users/sousou04/Documents/GhostESP/Ghost_ESP/main/managers/wifi_manager.c: In function 'live_ap_scan_callback':
+/Users/sousou04/Documents/GhostESP/Ghost_ESP/main/managers/wifi_manager.c:4018:43: warning: taking address of packed member of 'struct <anonymous>' may result in an unaligned pointer value [-Waddress-of-packed-member]
+ 4018 |     const wifi_ieee80211_mac_hdr_t *hdr = &ipkt->hdr;
+      |                                           ^~~~~~~~~~
+/Users/sousou04/Documents/GhostESP/Ghost_ESP/main/managers/wifi_manager.c:4050:18: warning: unused variable 'cap' [-Wunused-variable]
+ 4050 |         uint16_t cap = (uint16_t)payload[34] | ((uint16_t)payload[35] << 8);
+      |                  ^~~
+/Users/sousou04/Documents/GhostESP/Ghost_ESP/main/managers/wifi_manager.c: In function 'wifi_manager_start_ip_lookup':
+/Users/sousou04/Documents/GhostESP/Ghost_ESP/main/managers/wifi_manager.c:4295:31: warning: unused variable 'qret' [-Wunused-variable]
+ 4295 |                     esp_err_t qret = mdns_query_ptr(services[s].query, "_tcp", 2000, 30, &mdnsresult);
+      |                               ^~~~
+/Users/sousou04/Documents/GhostESP/Ghost_ESP/main/managers/wifi_manager.c: In function 'wifi_manager_scanall_chart':
+/Users/sousou04/Documents/GhostESP/Ghost_ESP/main/managers/wifi_manager.c:4911:17: warning: unused variable 'sta_format' [-Wunused-variable]
+ 4911 |     const char* sta_format =       "│   -> STA: %02X:%02X:%02X:%02X:%02X:%02X                                             │"; // Formatted station line
+      |                 ^~~~~~~~~~
+/Users/sousou04/Documents/GhostESP/Ghost_ESP/main/managers/wifi_manager.c: In function 'inject_sae_commit_frame':
+/Users/sousou04/Documents/GhostESP/Ghost_ESP/main/managers/wifi_manager.c:5700:24: warning: unused variable 'sae_flood_password' [-Wunused-variable]
+ 5700 |     static const char *sae_flood_password = NULL;
+      |                        ^~~~~~~~~~~~~~~~~~
+/Users/sousou04/Documents/GhostESP/Ghost_ESP/main/managers/wifi_manager.c: In function 'sae_monitor_callback':
+/Users/sousou04/Documents/GhostESP/Ghost_ESP/main/managers/wifi_manager.c:6224:28: warning: unused variable 'auth_payload' [-Wunused-variable]
+ 6224 |             const uint8_t *auth_payload = (const uint8_t*)ipkt; // ipkt->payload already points past header in struct
+      |                            ^~~~~~~~~~~~
+/Users/sousou04/Documents/GhostESP/Ghost_ESP/main/managers/wifi_manager.c: In function 'wifi_track_callback':
+/Users/sousou04/Documents/GhostESP/Ghost_ESP/main/managers/wifi_manager.c:6550:43: warning: taking address of packed member of 'struct <anonymous>' may result in an unaligned pointer value [-Waddress-of-packed-member]
+ 6550 |     const wifi_ieee80211_mac_hdr_t *hdr = &ipkt->hdr;
+      |                                           ^~~~~~~~~~
+/Users/sousou04/Documents/GhostESP/Ghost_ESP/main/managers/wifi_manager.c: At top level:
+/Users/sousou04/Documents/GhostESP/Ghost_ESP/main/managers/wifi_manager.c:495:13: warning: 'wifi_retry_timer_callback' declared 'static' but never defined [-Wunused-function]
+  495 | static void wifi_retry_timer_callback(void* arg);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/sousou04/Documents/GhostESP/Ghost_ESP/main/managers/wifi_manager.c:5581:18: warning: 'sae_calculate_confirm' defined but not used [-Wunused-function]
+ 5581 | static esp_err_t sae_calculate_confirm(sae_data_t *sae, uint16_t send_confirm, uint8_t *confirm) {
+      |                  ^~~~~~~~~~~~~~~~~~~~~
+/Users/sousou04/Documents/GhostESP/Ghost_ESP/main/managers/wifi_manager.c:603:13: warning: 'reverse_mac' defined but not used [-Wunused-function]
+  603 | static void reverse_mac(const uint8_t *src, uint8_t *dst) {
+      |             ^~~~~~~~~~~
+/Users/sousou04/Documents/GhostESP/Ghost_ESP/main/managers/wifi_manager.c:565:13: warning: 'station_exists' defined but not used [-Wunused-function]
+  565 | static bool station_exists(const uint8_t *station_mac, const uint8_t *ap_bssid) {
+      |             ^~~~~~~~~~~~~~
+/Users/sousou04/Documents/GhostESP/Ghost_ESP/main/managers/wifi_manager.c:438:13: warning: 'event_handler' defined but not used [-Wunused-function]
+  438 | static void event_handler(void *arg, esp_event_base_t event_base, int32_t event_id,
+      |             ^~~~~~~~~~~~~
+/Users/sousou04/Documents/GhostESP/Ghost_ESP/main/managers/wifi_manager.c:407:13: warning: 'tolower_str' defined but not used [-Wunused-function]
+  407 | static void tolower_str(const uint8_t *src, char *dst) {
+      |             ^~~~~~~~~~~
+In file included from /Users/sousou04/Documents/GhostESP/Ghost_ESP/include/managers/views/terminal_screen.h:5,
+                 from /Users/sousou04/Documents/GhostESP/Ghost_ESP/main/managers/wifi_manager.c:41:
+/Users/sousou04/Documents/GhostESP/Ghost_ESP/include/managers/display_manager.h:13:17: warning: 'rainbow_hue' defined but not used [-Wunused-variable]
+   13 | static uint16_t rainbow_hue = 0;
+      |                 ^~~~~~~~~~~
+/Users/sousou04/Documents/GhostESP/Ghost_ESP/include/managers/display_manager.h:12:20: warning: 'rainbow_timer' defined but not used [-Wunused-variable]
+   12 | static lv_timer_t *rainbow_timer = NULL;
+      |                    ^~~~~~~~~~~~~
+In file included from /Users/sousou04/Documents/GhostESP/Ghost_ESP/main/managers/wifi_manager.c:4:
+/Users/sousou04/Documents/GhostESP/Ghost_ESP/include/core/callbacks.h:90:16: warning: 'router_ip' defined but not used [-Wunused-variable]
+   90 | static uint8_t router_ip[4];
+      |                ^~~~~~~~~
+[6/10] Linking C static library esp-idf/main/libmain.a
+[7/10] Generating ld/sections.ld
+info: INFO: Symbol LV_I2C defined in multiple locations (see below). Please check if this is a correct behavior or a random name match:
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:515
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_tft/Kconfig:1009
+info: INFO: Symbol LV_TOUCH_SPI_MISO defined in multiple locations (see below). Please check if this is a correct behavior or a random name match:
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:87
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:222
+info: INFO: Symbol LV_TOUCH_SPI_MOSI defined in multiple locations (see below). Please check if this is a correct behavior or a random name match:
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:96
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:233
+info: INFO: Symbol LV_TOUCH_SPI_CLK defined in multiple locations (see below). Please check if this is a correct behavior or a random name match:
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:245
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:105
+info: INFO: Symbol LV_TOUCH_SPI_CS defined in multiple locations (see below). Please check if this is a correct behavior or a random name match:
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:113
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:254
+info: INFO: Symbol LV_TOUCH_X_MIN defined in multiple locations (see below). Please check if this is a correct behavior or a random name match:
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:266
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:345
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:133
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:385
+info: INFO: Symbol LV_TOUCH_Y_MIN defined in multiple locations (see below). Please check if this is a correct behavior or a random name match:
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:391
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:139
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:271
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:350
+info: INFO: Symbol LV_TOUCH_X_MAX defined in multiple locations (see below). Please check if this is a correct behavior or a random name match:
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:276
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:397
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:355
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:145
+info: INFO: Symbol LV_TOUCH_Y_MAX defined in multiple locations (see below). Please check if this is a correct behavior or a random name match:
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:151
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:403
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:360
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:281
+info: INFO: Symbol LV_TOUCH_XY_SWAP defined in multiple locations (see below). Please check if this is a correct behavior or a random name match:
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:409
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:365
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:157
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:286
+info: INFO: Symbol LV_TOUCH_INVERT_X defined in multiple locations (see below). Please check if this is a correct behavior or a random name match:
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:370
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:291
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:162
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:414
+info: INFO: Symbol LV_TOUCH_INVERT_Y defined in multiple locations (see below). Please check if this is a correct behavior or a random name match:
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:375
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:296
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:167
+    /Users/sousou04/Documents/GhostESP/Ghost_ESP/components/lvgl_esp32_drivers/lvgl_touch/Kconfig:419
+info: Trying to set symbol ESPTOOLPY_FLASHSIZE_2MB to n, but it is currently selected by choice ESPTOOLPY_FLASHSIZE. For setting it to n, set another choice symbol to y instead.
+info: Trying to set symbol PARTITION_TABLE_SINGLE_APP to n, but it is currently selected by choice PARTITION_TABLE_TYPE. For setting it to n, set another choice symbol to y instead.
+info: Trying to set symbol COMPILER_OPTIMIZATION_DEBUG to n, but it is currently selected by choice COMPILER_OPTIMIZATION. For setting it to n, set another choice symbol to y instead.
+info: Trying to set symbol COMPILER_ORPHAN_SECTIONS_WARNING to n, but it is currently selected by choice COMPILER_ORPHAN_SECTIONS. For setting it to n, set another choice symbol to y instead.
+info: Trying to set symbol BT_BLUEDROID_ENABLED to n, but it is currently selected by choice BT_HOST. For setting it to n, set another choice symbol to y instead.
+info: Trying to set symbol ESP_DEFAULT_CPU_FREQ_MHZ_160 to n, but it is currently selected by choice ESP_DEFAULT_CPU_FREQ_MHZ. For setting it to n, set another choice symbol to y instead.
+info: Trying to set symbol ESP32S3_DATA_CACHE_LINE_32B to n, but it is currently selected by choice ESP32S3_DATA_CACHE_LINE_SIZE. For setting it to n, set another choice symbol to y instead.
+info: Trying to set symbol FATFS_LFN_NONE to n, but it is currently selected by choice FATFS_LONG_FILENAMES. For setting it to n, set another choice symbol to y instead.
+info: Trying to set symbol LV_TOUCH_CONTROLLER_NONE to n, but it is currently selected by choice None. For setting it to n, set another choice symbol to y instead.
+[8/10] Linking CXX executable Ghost_ESP_IDF.elf
+[9/10] Generating binary image from built executable
+esptool.py v4.10.0
+Creating esp32s3 image...
+Merged 2 ELF sections
+Successfully created esp32s3 image.
+Generated /Users/sousou04/Documents/GhostESP/Ghost_ESP/build/Ghost_ESP_IDF.bin
+[10/10] cd /Users/sousou04/Documents/GhostESP/Ghost_ESP/build/esp-idf/esptool_py && /Users/sousou04/.espressif/python_env/idf5.4_py3.14_env/bin/python /Users/sousou04/esp/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app /Users/sousou04/Documents/GhostESP/Ghost_ESP/build/partition_table/partition-table.bin /Users/sousou04/Documents/GhostESP/Ghost_ESP/build/Ghost_ESP_IDF.bin
+Ghost_ESP_IDF.bin binary size 0x36d970 bytes. Smallest app partition is 0x3d0000 bytes. 0x62690 bytes (10%) free.
